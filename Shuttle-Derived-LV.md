@@ -1,1 +1,0 @@
-Vehicles that use the SSME and are derived from Space Shuttle hardware.
