@@ -22,5 +22,5 @@
 - - - -
 ### Common Concepts
 * [Heavy Lift LVs](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/Heavy-Lift-LVs)
-* LRB/LFBB
+* [LRB/LFBB](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/LRB-LFBB)
 * Other concepts
