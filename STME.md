@@ -1,5 +1,3 @@
 STME
-
-National Launch System
-
-Advanced Launch System
+* National Launch System
+* Advanced Launch System
