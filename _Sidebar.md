@@ -1,8 +1,6 @@
 ### Engines
 - - - -
 * [SSME](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME)
-  * STS
-  * Shuttle-Derived LV
 * [SSME-35](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-35)
   * *Boldly Going* Atlas III
 * [SSME-50](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-50)
