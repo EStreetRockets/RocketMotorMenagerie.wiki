@@ -8,7 +8,7 @@ A diagram of the Atlas III family based on the Shuttle boosters (By ArnieHolmes)
 
 ![The Atlas III System](https://user-images.githubusercontent.com/43509132/164760589-7b8ee2ef-ac3c-4224-b9cf-c8a7da96062f.png)
 
+You can read the original study [here](https://ntrs.nasa.gov/citations/19910013053).
 
-* Shuttle LRB 
-  * Reusable P/A Module (5 engines)
-  * Expendable (4 Engines)
+## Alternate Shuttle LRB 
+Another Shuttle LRB, using four SSME-35s. This was a more conventional expendable proposal.
