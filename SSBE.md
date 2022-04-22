@@ -1,5 +1,6 @@
 # SSBE
 
+[Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
 [Booster engines derived from the Space Shuttle Main Engine](https://ntrs.nasa.gov/citations/19770059130)
 
 ## Dual-Mode SSTO
