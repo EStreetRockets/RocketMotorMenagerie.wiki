@@ -1,4 +1,8 @@
-### SSME-35
+# SSME-35
+
+Sources:
+* [Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
+* [Liquid Rocket Booster (LRB) for the Space Transportation System (STS) systems study. Volume 2: Addendum 1](https://ntrs.nasa.gov/citations/19910013053)
 
 ## *Boldly Going* Shuttle LRB/Atlas III
 Excerpt from [*Boldly Going*](https://www.alternatehistory.com/forum/threads/boldly-going-a-history-of-an-american-space-station.502152/) by E_of_Pi and TJ Cizadlo
