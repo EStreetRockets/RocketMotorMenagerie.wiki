@@ -4,14 +4,9 @@
 * [SSME-35](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-35)
 * [SSME-50](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-50)
 * [SSME-50-150](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-50-150)
-  * Dual-Mode SSTO
-  * Trans-Atmospheric Vehicle
 * [SSME-150](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-150)
-  * Trans-Atmospheric Vehicle
-  * HLLV Upper Stage
 * [LRBE](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/LRBE)
 * [SSBE](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSBE)
-  * Dual-Mode SSTO
 * [STME](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/STME)
   * National Launch System
   * Advanced Launch System
