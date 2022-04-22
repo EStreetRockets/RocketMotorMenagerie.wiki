@@ -4,7 +4,7 @@
   * [STS](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/Space-Shuttle)
   * [Shuttle-Derived LV](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/Shuttle-Derived-LV)
 * SSME-35
-  * *Boldly Going* Atlas III
+  * [*Boldly Going* Atlas III](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/Boldy-Going-Atlas-III)
 * SSME-50
 * SSME-50/150
   * Dual-Mode SSTO
