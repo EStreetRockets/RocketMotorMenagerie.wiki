@@ -1,4 +1,4 @@
-### Welcome to the Rocket Motor Menagerie wiki!
+### Welcome to the Rocket Motor Menagerie Wiki!
 
 So, RMM has a bunch of wacky, unique, and rather unknown engines. This wiki aims to highlight some of the interesting rockets and vehicles that can be built using RMM engines and parts from Stock and other mods.
 
