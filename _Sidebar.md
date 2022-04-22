@@ -2,7 +2,6 @@
 - - - -
 * [SSME](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME)
 * [SSME-35](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-35)
-  * *Boldly Going* Atlas III
 * [SSME-50](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-50)
 * [SSME-50-150](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/SSME-50-150)
   * Dual-Mode SSTO
