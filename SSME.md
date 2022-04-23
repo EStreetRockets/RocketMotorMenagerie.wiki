@@ -1,5 +1,5 @@
 Space Shuttle Main Engine
-* [Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
+* [Space Shuttle Main Engine Orientation](http://large.stanford.edu/courses/2011/ph240/nguyen1/docs/SSME_PRESENTATION.pdf)
 
 * STS
 * Shuttle-Derived LV
