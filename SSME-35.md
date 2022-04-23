@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/43509132/164863959-a5760044-2664-4295-ab98-ee49bb3ca129.png)
+![image](https://user-images.githubusercontent.com/43509132/164865568-13570b17-c799-4ae5-8b19-4e8e734682fd.png)
 
 The SSME-35 is a modified SSME with a change from a standard area ratio to an area ratio of 35:1. This modification improves engine performance at sea level, resulting in increases in thrust and specific impulse. Other than the alternate nozzle, the engine is essentially to the SSME.
 
