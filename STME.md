@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/43509132/164867086-c50766d0-9b8b-44cc-aebc-f09cd89706de.png)
+![image](https://user-images.githubusercontent.com/43509132/164951355-4cfe7c0f-e3d4-4a98-ad72-987dddd4c923.png)
 
 Sources:
 * [Space Transformation Main Engine](https://ntrs.nasa.gov/citations/19920023034) (Page 50)
