@@ -1,4 +1,4 @@
-# SSBE
+![image](https://user-images.githubusercontent.com/43509132/164952089-286e900c-291f-400c-b97e-beaaa3a796d2.png)
 
 Sources:
 * [Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
