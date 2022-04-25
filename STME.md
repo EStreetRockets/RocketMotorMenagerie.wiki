@@ -1,6 +1,8 @@
 ![image](https://user-images.githubusercontent.com/43509132/164951355-4cfe7c0f-e3d4-4a98-ad72-987dddd4c923.png)
 
-The STME program started in 1988 under the NASA/USAF's Advanced Launch System. This program sought to create a brand new heavy-lift architecture capable of launching a variety of payloads. ALS eventually became a program for incubating new tech like the STME. After ALS, STME found a home lifting NASA/USAF's proposed shuttle-derived National Launch System. NLS would have launch crew vehicles, space station logistics, military satellites, and various other payloads. During NLS, STME was also proposed for all sorts of vehicles under President George H. W. Bush's 1989 "Space Exploration Initiative" and NASA's Advanced Transportation Systems Studies of the mid-1990s. In 1994, the STME program was canceled. It was would have required $1.1 billion and another 8.5 years to be complete. However, it would live on in the RS-68 powering the Delta IV. In 1995 Rocketdyne was chosen to provide main propulsion for the Delta IV. RS-68 development was started in 1997, heavily derived from work from the STME. RS-68 flew in 2002 on the Delta IV's inaugural flight.
+The STME program started in 1988 under the NASA/USAF's Advanced Launch System. This program sought to create a brand new heavy-lift architecture capable of launching a variety of payloads. ALS eventually became a program for incubating new tech like the STME. After ALS, STME found a home lifting NASA/USAF's proposed shuttle-derived National Launch System. NLS would have launch crew vehicles, space station logistics, military satellites, and various other payloads. During NLS, STME was also proposed for all sorts of vehicles under President George H. W. Bush's 1989 "Space Exploration Initiative" and NASA's Advanced Transportation Systems Studies of the mid-1990s. 
+
+In 1994, the STME program was canceled. It was would have required $1.1 billion and another 8.5 years to be complete. However, it would live on in the RS-68 powering the Delta IV. In 1995 Rocketdyne was chosen to provide main propulsion for the Delta IV. RS-68 development was started in 1997, heavily derived from work from the STME. RS-68 flew in 2002 on the Delta IV's inaugural flight.
 
 There are more than a few misconceptions of STME frequently seen around the internet that are addressed below.
 * STME is not derived from SSME. While lessons learned from SSME, J-2, and LR-87 influenced STME development, STME was a clean-sheet engine design. It did seek to improve on the SSME by reducing the number of individual parts and making the engine simpler overall.
@@ -10,7 +12,8 @@ There are more than a few misconceptions of STME frequently seen around the inte
 
 Sources:
 * [Space Transformation Main Engine](https://ntrs.nasa.gov/citations/19920023034) (Page 50)
-* 
+* [Advanced Launch System Rocket Engine Defined](https://www.nasa.gov/home/hqnews/1990/90-113.txt)
+* [Evaluation of undeveloped rocket engine cycle applications to advanced transportation](https://ntrs.nasa.gov/citations/19910021901)
 
 ### National Launch System
 ### Advanced Launch System
