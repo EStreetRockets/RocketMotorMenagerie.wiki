@@ -5,3 +5,7 @@ The SSME-50 is a modified SSME with a change from a standard area ratio to an ar
 Sources:
 * [Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
 * [Final Report on Boeing Transatmospheric Vehicle (TAV) Concepts](https://apps.dtic.mil/sti/citations/ADB216503) (p. 147)
+
+## Vehicle Concepts
+
+While the SSME-50 was never proposed for any vehicles in real life, pictured below are a few examples of vehicles made in KSP that use the RM-25-50 'Osorno'.
