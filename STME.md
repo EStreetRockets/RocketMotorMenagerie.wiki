@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/43509132/164951355-4cfe7c0f-e3d4-4a98-ad72-987dddd4c923.png)
+![STME](https://user-images.githubusercontent.com/43509132/164951355-4cfe7c0f-e3d4-4a98-ad72-987dddd4c923.png)
 
 The Space Transportation Main Engine (STME) is a gas-generator engine using LH2/LOX propellants and designed to be cheap, reliable, and versatile. It comes in three variants with different nozzles, based on the proposals pictured. The 'common nozzle' is the basic configuration and can be used for a variety of vehicles. The 'core' variant is optimized for higher performance at higher altitudes as it is intended for use on the core stage of heavy left vehicles. The 'booster' variant is optimized for it's use on liquid rocket boosters, and as such has better performance at sea level.
 
@@ -20,7 +20,7 @@ Sources:
 * [Propulsion for the 21st Century—RS-68](http://www.rocket-propulsion.info/resources/articles/PropulsionForThe21stCentury-RS-68.pdf)
 
 ### National Launch System
-https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Nls_launch_family.svg/1200px-Nls_launch_family.svg.png
+![The National Launch System Family](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Nls_launch_family.svg/1200px-Nls_launch_family.svg.png)
 
 
 ### Advanced Launch System
