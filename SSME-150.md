@@ -2,12 +2,16 @@
 
 The SSME-150 is a modified SSME with a change from a standard area ratio to an area ratio of 150:1. This improves performance at high-altitudes and in vacuum. The SSME-150 comes in two versions: altitude start and orbital restart. For the altitude start, the engine is used shortly after launch during upper stage operation for a sub-orbital burn to establish orbit. The orbital restart is intended for burns on-orbit, such as a trans lunar injection burn.
 
-The two configurations differ based on the starting thermal conditions for the engine components and fluids. The altitude start configuration involves  changes to the ignition sequence that require very light hardware modifications. On-orbit, the thermal conditions are quite different, thanks to solar irradiance, Earth albedo, Earth emissivity, and shadows cast by the upper stage and engine components. This requires the same changes to the ignition sequence, heating of certain components, and white thermal control paint on the LOX turbomachinery and ducting and nozzle.
+The two configurations differ based on the starting thermal conditions for the engine components and fluids. The altitude start configuration involves  changes to the ignition sequence that require very light hardware modifications. On-orbit, the thermal conditions are quite different, thanks to solar irradiance, Earth albedo, Earth emissivity, and shadows cast by the upper stage and engine components. This requires the same changes to the ignition sequence, heating of certain components, and white thermal control paint on the LOX turbomachinery and ducting and nozzle. Insulation and reflective foil surrounding the powerhead can also help provide the necessary thermal conditions.
+
+Sources:
+* [Final Report on Boeing Transatmospheric Vehicle (TAV) Concepts](https://apps.dtic.mil/sti/citations/ADB216503)
+* [Advanced transportation system studies technical area 3: Alternate propulsion system concepts. SSME upper stage use](https://ntrs.nasa.gov/citations/19940012625)
 
 ## HLV Upper Stages
 
 ## Trans-Atmospheric Vehicle
- [Final Report on Boeing Transatmospheric Vehicle (TAV) Concepts](https://apps.dtic.mil/sti/citations/ADB216503)
+[Final Report on Boeing Transatmospheric Vehicle (TAV) Concepts](https://apps.dtic.mil/sti/citations/ADB216503) 
 
 **A selection of TAV concepts:**
 
