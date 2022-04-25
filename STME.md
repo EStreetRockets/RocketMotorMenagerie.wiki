@@ -14,6 +14,7 @@ Sources:
 * [Space Transformation Main Engine](https://ntrs.nasa.gov/citations/19920023034) (Page 50)
 * [Advanced Launch System Rocket Engine Defined](https://www.nasa.gov/home/hqnews/1990/90-113.txt)
 * [Evaluation of undeveloped rocket engine cycle applications to advanced transportation](https://ntrs.nasa.gov/citations/19910021901)
+* [Propulsion for the 21st Century—RS-68](http://www.rocket-propulsion.info/resources/articles/PropulsionForThe21stCentury-RS-68.pdf)
 
 ### National Launch System
 ### Advanced Launch System
