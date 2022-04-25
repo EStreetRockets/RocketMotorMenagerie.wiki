@@ -6,7 +6,7 @@ The STME program started in 1986 under the NASA/USAF's Advanced Launch System (A
 
 In 1994, the STME program was canceled. It was would have required $1.1 billion and another 8.5 years to be complete. However, it would live on in the RS-68 powering the Delta IV. In 1995 Rocketdyne was chosen to provide main propulsion for the Delta IV. RS-68 development was started in 1997, heavily derived from work from the STME. RS-68 flew in 2002 on the Delta IV's inaugural flight.
 
-There are more than a few misconceptions of STME frequently seen around the internet that are addressed below.
+There are more than a few misconceptions of STME floating around the Internet that are addressed below.
 * STME is not derived from SSME. While lessons learned from SSME, J-2, and LR-87 influenced STME development, STME was a clean-sheet engine design. It did seek to improve on the SSME by reducing the number of individual parts and making the engine simpler overall.
 * STME is not just an expendable version of the SSME. It was actually intended to be reused up to 10 times, as both NLS and ALS included architectures with partially reusable vehicles. It's not related to SSME. It is a different engine unto itself.
 * STME is not just RS-68 with a regenerative nozzle. The main difference is their engine cycle: RS-68 has a pretty standard gas generator cycle and dumps its exhaust overboard, while STME uses a "High Pressure Low Pump Discharge Cycle" and exhaust is used to cool the nozzle.
