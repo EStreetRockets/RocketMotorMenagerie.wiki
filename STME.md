@@ -2,7 +2,7 @@
 
 The Space Transportation Main Engine (STME) is a gas-generator engine using LH2/LOX propellants and designed to be cheap, reliable, and versatile. It comes in three variants with different nozzles, based on the proposals pictured. The 'common nozzle' is the basic configuration and can be used for a variety of vehicles. The 'core' variant is optimized for higher performance at higher altitudes as it is intended for use on the core stage of heavy left vehicles. The 'booster' variant is optimized for it's use on liquid rocket boosters, and as such has better performance at sea level.
 
-The STME program started in 1986 under the NASA/USAF's Advanced Launch System (ALS). This program sought to create a brand new heavy-lift architecture capable of launching a variety of payloads. ALS eventually became a program for incubating new tech like the STME. After ALS, STME found a home lifting NASA/USAF's proposed shuttle-derived National Launch System. NLS would have launch crew vehicles, space station logistics, military satellites, and various other payloads. During NLS, STME was also proposed for all sorts of vehicles under President George H. W. Bush's 1989 "Space Exploration Initiative" and NASA's Advanced Transportation Systems Studies of the mid-1990s. 
+The STME program started in 1986 under the NASA/USAF's Advanced Launch System (ALS). This program sought to create a brand new heavy-lift architecture capable of launching a variety of payloads. ALS eventually became a program for incubating new tech like the STME. After ALS, STME found a home lifting NASA/USAF's proposed shuttle-derived National Launch System (NLS). During NLS, STME was also proposed for all sorts of vehicles under President George H. W. Bush's 1989 "Space Exploration Initiative" and NASA's Advanced Transportation Systems Studies of the mid-1990s. 
 
 In 1994, the STME program was canceled. It was would have required $1.1 billion and another 8.5 years to be complete. However, it would live on in the RS-68 powering the Delta IV. In 1995 Rocketdyne was chosen to provide main propulsion for the Delta IV. RS-68 development was started in 1997, heavily derived from work from the STME. RS-68 flew in 2002 on the Delta IV's inaugural flight.
 
@@ -20,7 +20,9 @@ Sources:
 * [Propulsion for the 21st Century—RS-68](http://www.rocket-propulsion.info/resources/articles/PropulsionForThe21stCentury-RS-68.pdf)
 
 ### National Launch System
+
 ![The National Launch System Family](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Nls_launch_family.svg/1200px-Nls_launch_family.svg.png)
 
+The NLS family of launch vehicles was a joint NASA-USAF program that evolved from the ALS launch vehicle family and a cargo-only version of the Space Shuttle system known as the Shuttle-C. NLS would have launched crew vehicles, space station logistics, military satellites, and various other payloads. Read more [here].
 
 ### Advanced Launch System
