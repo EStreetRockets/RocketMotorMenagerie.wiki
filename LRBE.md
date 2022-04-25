@@ -4,3 +4,7 @@ The LRBE is a SSME modified to operate with methane as the fuel and coolant. Sin
 
 Source:
 * [Potential SSME modifications to provide extended capabilities for future applications](https://arc.aiaa.org/doi/pdf/10.2514/6.1978-976)
+
+## Vehicle Concepts
+
+While the LRBE was never proposed for any vehicles in real life, pictured below are a few examples of vehicles made in KSP that use the RM-4LR-35 'Arenysaurus'.
