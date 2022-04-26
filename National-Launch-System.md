@@ -1,1 +1,1 @@
-![nls-family-diagram](https://user-images.githubusercontent.com/43509132/165359166-bb7bd161-77b6-493e-8e13-e9c86a6c7e0a.png)
+![nls-family-diagram](https://user-images.githubusercontent.com/43509132/165359583-eb5a8941-bcee-412a-a32b-ca591a353191.png)
