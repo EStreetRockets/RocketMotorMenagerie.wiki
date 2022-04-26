@@ -27,7 +27,7 @@ The Advanced Launch System (ALS) was a NASA-USAF launch family program which aim
 
 ### National Launch System
 
-![nls-family-diagram](https://user-images.githubusercontent.com/43509132/165359166-bb7bd161-77b6-493e-8e13-e9c86a6c7e0a.png)
+![nls-family-diagram](https://user-images.githubusercontent.com/43509132/165359583-eb5a8941-bcee-412a-a32b-ca591a353191.png)
 
 The National Launch System (NLS) family of launch vehicles was a joint NASA-USAF program that evolved from the ALS launch vehicle family and a cargo-only version of the Space Shuttle system known as the Shuttle-C. NLS would have launched crew vehicles, space station logistics, military satellites, and various other payloads. Read more [here](https://github.com/EStreetRockets/RocketMotorMenagerie/wiki/National-Launch-System).
 
